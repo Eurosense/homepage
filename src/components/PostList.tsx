@@ -60,7 +60,7 @@ export function PostList({ posts }: { posts: Post[] }) {
                   </p>
 
                   <h3 className="text-lg leading-snug">
-                    <Link href={post.urlPath} className="hover:text-purple">
+                    <Link href={post.urlPath} className="font-bold hover:text-purple">
                       {post.title}
                     </Link>
                   </h3>
