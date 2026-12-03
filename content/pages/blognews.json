@@ -129,7 +129,7 @@
     },
     {
       "id": "671d1d846839c101f758d3e4",
-      "theme": "bright-inverse",
+      "theme": "white-bold",
       "blocks": [
         {
           "type": "postList"
