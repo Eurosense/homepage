@@ -41,14 +41,14 @@
       "verticalAlign": "center",
       "grid": {
         "mobile": {
-          "rows": 29,
+          "rows": 39,
           "rowMin": "24px",
           "columns": 8,
           "rowGap": "11.0px",
           "columnGap": "11.0px"
         },
         "desktop": {
-          "rows": 39,
+          "rows": 45,
           "rowMin": "calc(var(--container-width) * var(--row-height-scaling-factor))",
           "columns": 24,
           "rowScale": 0.0215
@@ -57,10 +57,9 @@
       "blocks": [
         {
           "type": "document",
-          "title": "EuroSense - making sense to then make change. Gretchen Knoll-Rosk",
-          "href": "/files/eurosense-making-sense-to-then-make-change-gretchen-knoll-rosk.pdf",
+          "title": "Eurosense Signifier Correlations: An Exploratory Working Paper. Roberto Bonino",
+          "href": "/files/eurosense-signifier-correlations-exploratory-working-paper-v2.pdf",
           "kind": "pdf",
-          "sourceHref": "https://drive.google.com/file/d/1qlr7LW2RtW15h7WjMwXxM915POGzlOs_/view?usp=drive_link",
           "layout": {
             "mobile": {
               "area": "1/2/3/10",
@@ -69,8 +68,47 @@
               "align": "flex-start"
             },
             "desktop": {
-              "area": "1/2/2/14",
+              "area": "1/2/2/18",
               "zIndex": 1,
+              "justify": "flex-start",
+              "align": "flex-start"
+            }
+          }
+        },
+        {
+          "type": "richText",
+          "html": "<div><p style=\"white-space:pre-wrap;\">This working paper looks at how correlations between the signifiers in the EuroSense collector can help explore the data. It covers the 1,327 stories gathered up to 22 November 2026. Sentiment is the strongest driver. Positive stories link to a desire to take action personally, while negative stories link to a demand for governments to take action. Time and scale are entangled. The future is linked to Europe and innovation while the present to the region and country.</p></div>",
+          "layout": {
+            "mobile": {
+              "area": "3/2/11/10",
+              "zIndex": 2,
+              "justify": "flex-start",
+              "align": "flex-start"
+            },
+            "desktop": {
+              "area": "2/2/7/24",
+              "zIndex": 2,
+              "justify": "flex-start",
+              "align": "flex-start"
+            }
+          }
+        },
+        {
+          "type": "document",
+          "title": "EuroSense - making sense to then make change. Gretchen Knoll-Rosk",
+          "href": "/files/eurosense-making-sense-to-then-make-change-gretchen-knoll-rosk.pdf",
+          "kind": "pdf",
+          "sourceHref": "https://drive.google.com/file/d/1qlr7LW2RtW15h7WjMwXxM915POGzlOs_/view?usp=drive_link",
+          "layout": {
+            "mobile": {
+              "area": "11/2/13/10",
+              "zIndex": 3,
+              "justify": "flex-start",
+              "align": "flex-start"
+            },
+            "desktop": {
+              "area": "7/2/8/14",
+              "zIndex": 3,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -81,14 +119,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">This paper provides an overview of the Eurosense initiative: the purpose, the approach, methods and tools. It further dives into the data collected through June 2026, which comprises about 1,280 citizen narratives on AI, transportation and climate change. The data shows a mostly negative tone: 58.8% of experiences were rated negative and 30.7% positive. Participants saw a role for both individual and government action. Participation is uneven. Germany and the Netherlands account for 57% of entries, and only 28% of contributors are under 35. Most participants are engaged civic actors, so the sample is not representative of the EU population. The paper closes with recommendations. These are to broaden and diversify participation, to use small-group Estuarine mapping to design local \"safe to fail\" micro-experiments, and to clarify Eurosense’s institutional role and data tools.</p></div>",
           "layout": {
             "mobile": {
-              "area": "3/2/5/10",
-              "zIndex": 2,
+              "area": "13/2/15/10",
+              "zIndex": 4,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "2/2/5/24",
-              "zIndex": 2,
+              "area": "8/2/11/24",
+              "zIndex": 4,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -101,14 +139,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "5/2/7/10",
-              "zIndex": 3,
+              "area": "15/2/17/10",
+              "zIndex": 5,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "5/2/6/14",
-              "zIndex": 3,
+              "area": "11/2/12/14",
+              "zIndex": 5,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -120,14 +158,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">The article describes a small-scale study by Charge Research Platform Volt that explored citizens’ experiences with generative AI using the SenseMaker method. Instead of surveys or interviews, participants shared personal stories and interpreted their own experiences, values, and concerns. This participatory approach places citizens’ lived experiences at the center and is presented as a model for more inclusive and democratic input into AI policy-making.</p></div>",
           "layout": {
             "mobile": {
-              "area": "7/2/9/10",
-              "zIndex": 4,
+              "area": "17/2/19/10",
+              "zIndex": 6,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "6/2/9/24",
-              "zIndex": 4,
+              "area": "12/2/15/24",
+              "zIndex": 6,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -140,14 +178,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "9/2/11/10",
-              "zIndex": 5,
+              "area": "19/2/21/10",
+              "zIndex": 7,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "9/2/10/16",
-              "zIndex": 5,
+              "area": "15/2/16/16",
+              "zIndex": 7,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -159,14 +197,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">The article centers on the EuroSense methodology, a participatory collective intelligence approach that moves beyond traditional surveys and top-down analysis. Using the SenseMaker® tool, citizens share short personal stories (micro-narratives) and then interpret their own experiences through structured “self-signification” questions. These individual interpretations are aggregated to reveal patterns grounded in lived experience, rather than researcher assumptions. Insights are then explored collaboratively through methods such as estuarine mapping, where citizens, policymakers, and other stakeholders jointly interpret the data and co-design actions. By combining narrative collection, distributed interpretation, and continuous feedback loops, EuroSense turns collective sensemaking into collective action and positions citizens as co-creators of knowledge and policy.</p></div>",
           "layout": {
             "mobile": {
-              "area": "11/2/13/10",
-              "zIndex": 6,
+              "area": "21/2/23/10",
+              "zIndex": 8,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "10/2/15/24",
-              "zIndex": 6,
+              "area": "16/2/21/24",
+              "zIndex": 8,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -179,14 +217,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "13/2/15/10",
-              "zIndex": 7,
+              "area": "23/2/25/10",
+              "zIndex": 9,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "15/2/16/17",
-              "zIndex": 7,
+              "area": "21/2/22/17",
+              "zIndex": 9,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -198,14 +236,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">This document presents a collection of narratives related to climate change, climate adaptation and sustainability, selected from the total collection of 1081 narratives collected by Eurosense. The detailed selection process is described in Appendix. Narratives are presented grouped by the categories they have been assigned by the respondents. The goal of this document is to provide material for sensemaking sessions.</p></div>",
           "layout": {
             "mobile": {
-              "area": "15/2/17/10",
-              "zIndex": 8,
+              "area": "25/2/27/10",
+              "zIndex": 10,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "16/2/19/24",
-              "zIndex": 8,
+              "area": "22/2/25/24",
+              "zIndex": 10,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -218,14 +256,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "17/2/19/10",
-              "zIndex": 9,
+              "area": "27/2/29/10",
+              "zIndex": 11,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "19/2/20/12",
-              "zIndex": 9,
+              "area": "25/2/26/12",
+              "zIndex": 11,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -237,14 +275,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">This paper contributes to reflections on the question of what is it to be a European by exploring how respondents to the Eurosense data collection relate to the concepts of Europe, European Union and democracy through word clouds built from the responses to the open questions of the Eurosense collector. It offers an interesting overlook at some general trends emerging from the wordclouds grouped by questions and coutry of residence. Some specific differences and trends were noticed and are presented as a starting point for meaningful discussion in the context of semnsemaking sessions within the Eurosense community.</p></div>",
           "layout": {
             "mobile": {
-              "area": "19/2/21/10",
-              "zIndex": 10,
+              "area": "29/2/31/10",
+              "zIndex": 12,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "20/2/23/24",
-              "zIndex": 10,
+              "area": "26/2/29/24",
+              "zIndex": 12,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -257,14 +295,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "21/2/23/10",
-              "zIndex": 11,
+              "area": "31/2/33/10",
+              "zIndex": 13,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "24/2/26/12",
-              "zIndex": 11,
+              "area": "30/2/32/12",
+              "zIndex": 13,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -275,14 +313,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">The primary analysis takes an exploratory approach and is aimed at providing a bird’s eye view of findings, enabling description and understanding of the main characteristics of the data. Its main focus is presenting responses visually in the form of plots and graphs and in this way identifying dominant patterns and outliers, while also identifying where it is necessary to disaggregate responses and determining the variables that will be used to do this. This is undertaken by using visualization tools (plots and graphs), quantitative techniques (summary statistics with some basic level of disaggregation and correlations among selected variables), and reading and analyzing sets of narratives from different groups of respondents. The sets of narratives for analysis can be extracted by filtering them using MCQs or can be drawn by selecting responses from dominant clusters or from outliers.</p></div>",
           "layout": {
             "mobile": {
-              "area": "23/2/25/10",
-              "zIndex": 12,
+              "area": "33/2/35/10",
+              "zIndex": 14,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "25/2/31/24",
-              "zIndex": 12,
+              "area": "31/2/37/24",
+              "zIndex": 14,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -295,14 +333,14 @@
           "kind": "pdf",
           "layout": {
             "mobile": {
-              "area": "25/2/27/10",
-              "zIndex": 13,
+              "area": "35/2/37/10",
+              "zIndex": 15,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "31/2/32/23",
-              "zIndex": 13,
+              "area": "37/2/38/23",
+              "zIndex": 15,
               "justify": "flex-start",
               "align": "flex-start"
             }
@@ -314,14 +352,14 @@
           "html": "<div><p style=\"white-space:pre-wrap;\">This exploratory dissertation creates and applies a non-computational adaptation of the Free Energy Principle (FEP) and Collective Intelligence (CI) to develop a scalable methodological framework (the FEP–CI framework) for analyzing science-technology-policy employment gaps. The research explores whether core concepts from FEP and CI can serve as useful principles for understanding employment system failures. Rather than claiming proven efficacy, it establishes a theoretical and conceptual foundation for future empirical and computational validation. Using the transition of students and graduates from study to workforce as a “sandbox,” it frames labor policy as an opportunity to test inclusive, iterative decision-making. The study includes a comprehensive literature review evaluating academic sources on traditional employment theories, FEP and CI to identify their analytical limitations, and assess the relevance and capacity of FEP and CI to address these gaps in employment policy analysis. Based on this analysis, the FEP-CI framework is developed. To empirically test the framework, employment experiences of 22 students and alumni from science-technology-policy programs are examined using the platform-based narrative collection tool SenseMaker®.</p></div>",
           "layout": {
             "mobile": {
-              "area": "27/2/29/10",
-              "zIndex": 14,
+              "area": "37/2/39/10",
+              "zIndex": 16,
               "justify": "flex-start",
               "align": "flex-start"
             },
             "desktop": {
-              "area": "32/2/39/24",
-              "zIndex": 14,
+              "area": "38/2/45/24",
+              "zIndex": 16,
               "justify": "flex-start",
               "align": "flex-start"
             }
